@@ -1,12 +1,12 @@
 services:
   backend:
-    build: ./back
+    build: ./Back
     container_name: tabletennis-backend
     ports:
       - "8000:8000"
 
   frontend:
-    build: ./front
+    build: ./Front
     container_name: tabletennis-frontend
     ports:
       - "8501:8501"
