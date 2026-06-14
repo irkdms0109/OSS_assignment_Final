@@ -1,0 +1,14 @@
+services:
+  backend:
+    build: ./back
+    container_name: tabletennis-backend
+    ports:
+      - "8000:8000"
+
+  frontend:
+    build: ./front
+    container_name: tabletennis-frontend
+    ports:
+      - "8501:8501"
+    depends_on:
+      - backend
