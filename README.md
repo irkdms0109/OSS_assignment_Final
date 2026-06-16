@@ -31,11 +31,11 @@ oss-final-recommend-app/
 
 프로젝트 최상위 폴더에서 아래 명령어를 실행합니다.
 
-docker compose up --build -d
+sudo docker compose up --build -d
 
 실행 중인 컨테이너를 확인합니다.
 
-docker ps
+sudo docker ps
 
 
 ## 접속 주소
@@ -55,4 +55,4 @@ http://EC2_PUBLIC_IP:8000/docs
 
 
 ## 실행 종료 방법
-docker compose down
+sudo docker compose down
